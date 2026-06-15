@@ -2,20 +2,6 @@
 
 Cálculo de la **tasa de incidencia de corrupción en trámites relacionados con el gobierno estatal por cada 100,000 habitantes**, a partir de los microdatos de la Encuesta Nacional de Calidad e Impacto Gubernamental (ENCIG) del INEGI.
 
-## Índice
-
-- [Definición del indicador](#definición-del-indicador)
-- [Estructura del repositorio](#estructura-del-repositorio)
-- [Requisitos](#requisitos)
-- [Obtención de los datos](#obtención-de-los-datos)
-- [Configuración](#configuración)
-- [Cómo ejecutar](#cómo-ejecutar)
-- [Descripción del flujo de cálculo](#descripción-del-flujo-de-cálculo)
-- [Variables y preguntas relevantes](#variables-y-preguntas-relevantes)
-- [Resultados generados](#resultados-generados)
-- [Adaptar a otro año o entidad](#adaptar-a-otro-año-o-entidad)
-- [Notas y limitaciones](#notas-y-limitaciones)
-
 ## Definición del indicador
 
 Total de actos de corrupción en la realización de trámites relacionados con el gobierno estatal medidos por la ENCIG, entre la población de Nuevo León de 18 años y más que realizó alguno de los trámites contemplados, multiplicado por 100,000 habitantes.
